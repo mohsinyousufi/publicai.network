@@ -761,6 +761,19 @@ The **Public AI Network** brings together a diverse coalition of researchers, pr
   </div>
 </div>
 
+<div class="card">
+  <div class="tab">Nathan E. Sanders</div>
+  <div class="content">
+    <div class="avatar c3">NS</div>
+    <div class="name">Nathan E. Sanders</div>
+    <div class="aff">Harvard Berkman Klein Center</div>
+    <div class="details">
+    <b>Focus:</b> Public AI advocacy, civic technology, AI for democracy
+    </div>
+    <div class="joined">2023</div>
+  </div>
+</div>
+
     <div class="card">
       <div class="tab">Joshua Tan</div>
       <div class="content">
